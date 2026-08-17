@@ -1,0 +1,54 @@
+{
+    "adm": {
+        "senha": "123",
+        "admin": true
+    },
+    "user": {
+        "senha": "123",
+        "admin": false
+    },
+    "Carlos Silva": {
+        "senha": "123",
+        "admin": false
+    },
+    "João Oliveira": {
+        "senha": "123",
+        "admin": false
+    },
+    "Mariana Santos": {
+        "senha": "123",
+        "admin": false
+    },
+    "Roberto Almeida": {
+        "senha": "123",
+        "admin": false
+    },
+    "Fernanda Costa": {
+        "senha": "123",
+        "admin": false
+    },
+    "Lucas Pereira": {
+        "senha": "123",
+        "admin": false
+    },
+    "Juliana Souza": {
+        "senha": "123",
+        "admin": false
+    },
+    "André Martins": {
+        "senha": "123",
+        "admin": false
+    },
+    "Patricia Rodrigues": {
+        "senha": "123",
+        "admin": false
+    },
+    "Rafael Ferreira": {
+        "senha": "123",
+        "admin": false
+    },
+    "Camila Gomes": {
+        "senha": "123",
+        "admin": false
+    }
+}
